@@ -122,3 +122,12 @@ footer {
         flex-direction: column;
     }
 }
+
+.project-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
